@@ -1,8 +1,8 @@
 # Nonogram Solver
 
-[![make.fun](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/c/nonogram-solver-01-run-20261202?ref=h379tqrk)
-[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/karmilanerila/nonogram-solver-01-run-20261202/rank.svg)](https://make.fun/c/nonogram-solver-01-run-20261202?ref=h379tqrk)
-[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/karmilanerila/nonogram-solver-01-run-20261202/reward.svg)](https://make.fun/c/nonogram-solver-01-run-20261202?ref=h379tqrk)
+[![make.fun](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?ref=h379tqrk)
+[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/karmilanerila/nonogram-solver-01-run-20261202/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?ref=h379tqrk)
+[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/karmilanerila/nonogram-solver-01-run-20261202/reward.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?ref=h379tqrk)
 
 A nonogram (paint-by-numbers) solver written from first principles: an exact
 per-line solver (dynamic programming over block placements, forced-cell
@@ -34,4 +34,4 @@ small and medium instances solved exactly, large 60–70 instances fall back
 to the propagated grid). House baseline line-guess 1.0.0 scores 200,000 on
 the same set.
 
-Built for [make.fun](https://make.fun/c/nonogram-solver-01-run-20261202?ref=h379tqrk).
+Built for [make.fun](https://make.fun/bounty/nonogram-solver-01-run-20261202?ref=h379tqrk).
